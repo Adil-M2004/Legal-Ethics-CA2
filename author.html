@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Adil Manzoor, the DkIT software development student who created the Repair / Rights website.">
+  <title>Author | Repair / Rights</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+
+  <style>
+    .author-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(130px, 23vw, 260px);
+      align-items: start;
+      gap: 16px clamp(24px, 6vw, 84px);
+      grid-template-rows: auto 1fr;
+      padding: clamp(44px, 8vw, 100px) 0 clamp(40px, 6vw, 76px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .author-hero h1 {
+      font-size: clamp(42px, 7vw, 86px);
+      margin: 18px 0;
+    }
+
+    .author-role {
+      margin-bottom: 18px;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .author-portrait {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      width: 100%;
+      margin: 0;
+      padding: 8px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 14px 36px #173a671a;
+    }
+
+    .author-portrait img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 35%;
+      border-radius: 13px;
+      background: var(--ice);
+    }
+
+    .author-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      padding: clamp(32px, 6vw, 72px) 0;
+    }
+
+    .author-card {
+      padding: clamp(22px, 3.5vw, 42px);
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 8px 26px #173a670b;
+    }
+
+    .author-card h2 {
+      margin-bottom: 12px;
+      font: 700 clamp(24px, 3vw, 32px)/1.2 Manrope, Arial, sans-serif;
+      letter-spacing: -.035em;
+    }
+
+    .author-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .author-card a {
+      display: inline-block;
+      margin-top: 16px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 620px) {
+      .author-hero {
+        grid-template-columns: minmax(0, 1fr) min(31vw, 130px);
+        gap: 12px 16px;
+      }
+
+      .author-hero h1 {
+        font-size: clamp(31px, 8vw, 48px);
+      }
+
+      .author-portrait {
+        grid-row: 1;
+      }
+
+      .author-hero .lede {
+        grid-column: 1 / -1;
+      }
+
+      .author-details {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">R</span>
+      <span>REPAIR<span class="brand-light"> / RIGHTS</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="iphone.html">iPhone</a>
+      <a href="vehicles.html">Vehicles</a>
+      <a href="ethics-law.html">Ethics &amp; law</a>
+      <a href="references.html">Sources</a>
+      <a href="author.html" aria-current="page">Author</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="author-hero" aria-labelledby="author-name">
+      <div>
+        <p class="eyebrow">About the author</p>
+        <h1 id="author-name">Adil Manzoor</h1>
+        <p class="author-role">Fourth-year Software Development student at DkIT</p>
+      </div>
+
+      <figure class="author-portrait">
+        <img src="images/profile-pic.jpg" alt="Portrait of Adil Manzoor">
+      </figure>
+
+      <p class="lede">
+        I’m in the final year of my BSc (Hons) in Computing in Software Development
+        at Dundalk Institute of Technology. I created this website for my Legal
+        and Ethical Issues in Computing module.
+      </p>
+    </section>
+
+    <section class="author-details" aria-label="Background and project">
+      <article class="author-card">
+        <h2>My background</h2>
+        <p>
+          I’m interested in web development, backend systems and software testing.
+          During my QA placement at Noesis in Dundalk, I worked with tools such
+          as Playwright and Selenium. I’ve also worked on a team project exploring
+          how a smart fridge can help people track what food they have and what
+          needs to be used soon.
+        </p>
+      </article>
+
+      <article class="author-card">
+        <h2>Why I built this site</h2>
+        <p>
+          I wanted to explore how software can affect what people can do with the
+          products they own. I looked at iPhone repairs, John Deere diagnostic
+          access and BMW engine control units to understand where repair access,
+          safety and manufacturer control can come into conflict.
+        </p>
+        <a href="index.html">Explore the case study</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>Right to Repair / Software Locks</span>
+    <span>Legal and Ethical Issues in Computing · 2026</span>
+  </footer>
+</body>
+</html>
